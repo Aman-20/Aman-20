@@ -1,26 +1,28 @@
-# 🚀 About Me
+# Hi, I’m Aman 👋
 
-- 👋 Hi, I’m Aman
-- 👀 I’m a full stack developer
-- 🌱 I’m currently learning
-- ⚓ I’m looking to collaborate on new ideas
-  
-# 🛠️ Technologies & Tools
+**Full-stack developer** building practical web apps with React, Node.js and Express.
 
-- Programming Languages: Python, JavaScript, C++
-- Web Development: HTML, CSS, React, Node.js, Express
-- Databases: MySQL, MongoDB
-- Tools: Git
-- Cloud: AWS
+- 🌱 Improving my full-stack development skills through projects
+- 💼 Open to full-stack developer opportunities and internships
+- 🤝 Happy to collaborate on new ideas
 
+## 🛠️ Technologies & Tools
 
-# 📫 Contact Me
+- **Languages:** JavaScript, C++
+- **Frontend:** HTML, CSS, React, Vite, Tailwind CSS, Bootstrap
+- **Backend:** Node.js, Express, REST APIs, EJS
+- **Databases:** MongoDB
+- **Tools:** Git, GitHub, Postman, Docker, Figma
+- **Cloud and deployment:** AWS, Vercel, Render, Netlify
 
-- Twitter: [@Aman7109](https://twitter.com/Aman7109)
-- Email: Rnafork@gmail.com
+## 📫 Contact
 
-Thank you for visiting my profile! Have a great day! 😊
+- Email: aman.nishad.dev@gmail.com
+- Twitter/X: [@Aman7109](https://twitter.com/Aman7109)
 
+---
+
+Thanks for visiting my profile! 😊
 
 
 
